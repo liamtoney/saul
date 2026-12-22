@@ -50,6 +50,9 @@ Documentation = "https://saul.liam.earth/"
 Source = "https://github.com/liamtoney/saul"
 Issues = "https://github.com/liamtoney/saul/issues"
 
+[tool.uv.dependency-groups]
+docs = { requires-python = ">=3.13" }
+
 [tool.hatch.version]
 source = "uv-dynamic-versioning"
 
